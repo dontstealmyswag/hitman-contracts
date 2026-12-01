@@ -492,23 +492,13 @@
                     },
                     "Context": {
                         "Targets": [
-                            "2d241583-bce0-4822-822b-b2f7f155207c",
-                            "2e51798e-bbf2-4872-adc6-d40d847962e4",
-                            "4b4044da-5495-49b6-b624-97606e57ff3a",
-                            "7b108fd9-e385-4766-b428-8bef36e34cae",
-                            "b00f75a8-5ba8-4178-84ba-5458310eb780",
-                            "29cdbd3d-7879-4fea-b8fb-246f9800504e",
-                            "2c7cf854-9027-479e-a7a9-ad5b3142229f",
-                            "c3bfa937-56cd-468e-8b4e-dbbed662e0ca",
-                            "8b5dfea4-7278-4f1b-8e57-1cbcef0dc29b",
-                            "f2512414-e04f-46b3-96ec-bedb6e6aeb88",
-                            "dd0071eb-0a49-4759-86ae-92581fd9dce6",
-                            "47de9521-bd32-4306-a070-0418cd20cfcb",
-                            "d99e8574-63a0-43ca-8943-ac7dfdd5b815",
-                            "a245e588-c084-4464-89c8-acb0ae73e337",
-                            "c90f9a15-b42e-4b00-86de-fc8808159c99"
-                        ],
-                        "TargetsCounter": 15,
+                                "5fb80b94-8b99-42b1-a432-32ec8a7ac924",
+                                "8ec25e69-4930-4f0d-8c7f-435d66940ffa",
+                                "9d97662a-cbd8-435c-8c8c-c5652f3cb8f2",
+                                "0074795b-8de4-4a29-8754-218266e25e44",
+                                "b6cddfb3-4058-43e6-a6ec-9a79d41d289b"
+                            ],
+                        "TargetsCounter": 5,
                         "TargetEscaped": false,
                         "Goal": 0,
                         "ForceUpdateCounters": 0
@@ -795,41 +785,6 @@
                 }
             },
             {
-                "Id": "Poisons_Sedative_Gumpack",
-                "Properties": {
-                    "LoadoutSlot": "gear",
-                    "RepositoryId": "ddaf38de-2ad3-467d-bdd0-2f6b13cd3f51"
-                }
-            },
-            {
-                "Id": "Poisons_Sedative_Gumpack",
-                "Properties": {
-                    "LoadoutSlot": "gear",
-                    "RepositoryId": "ddaf38de-2ad3-467d-bdd0-2f6b13cd3f51"
-                }
-            },
-            {
-                "Id": "Poisons_Sedative_Gumpack",
-                "Properties": {
-                    "LoadoutSlot": "gear",
-                    "RepositoryId": "ddaf38de-2ad3-467d-bdd0-2f6b13cd3f51"
-                }
-            },
-            {
-                "Id": "Poisons_Sedative_Gumpack",
-                "Properties": {
-                    "LoadoutSlot": "gear",
-                    "RepositoryId": "ddaf38de-2ad3-467d-bdd0-2f6b13cd3f51"
-                }
-            },
-            {
-                "Id": "Poisons_Sedative_Gumpack",
-                "Properties": {
-                    "LoadoutSlot": "gear",
-                    "RepositoryId": "ddaf38de-2ad3-467d-bdd0-2f6b13cd3f51"
-                }
-            },
-            {
                 "Id": "Poisons_Syringe_Emetic",
                 "Properties": {
                     "LoadoutSlot": "gear",
@@ -939,27 +894,6 @@
                 "Properties": {
                     "LoadoutSlot": "gear",
                     "RepositoryId": "c45e59f4-d8e1-4c37-b079-8b74b1fe9b24"
-                }
-            },
-            {
-                "Id": "Tools_Handyman_Wrench",
-                "Properties": {
-                    "LoadoutSlot": "gear",
-                    "RepositoryId": "494e74b2-f3c0-4c77-be15-8f22a6eed97b"
-                }
-            },
-            {
-                "Id": "Tools_Lockpick_S2",
-                "Properties": {
-                    "LoadoutSlot": "gear",
-                    "RepositoryId": "3ccbcbac-5822-4d26-bf10-7cd59796b822"
-                }
-            },
-            {
-                "Id": "Tools_Crowbar_Purple",
-                "Properties": {
-                    "LoadoutSlot": "gear",
-                    "RepositoryId": "ed550539-722d-447f-8ddf-207ed3402245"
                 }
             },
             {
@@ -1177,132 +1111,6 @@
                 "Properties": {
                     "LoadoutSlot": "gear",
                     "RepositoryId": "92330cd4-1bb1-419e-98d3-ef26631504bf"
-                }
-            },
-            {
-                "Id": "Poisons_Pills_Lethal",
-                "Properties": {
-                    "LoadoutSlot": "gear",
-                    "RepositoryId": "ef63eda6-6411-4ce0-b35b-143fc5767fc0"
-                }
-            },
-            {
-                "Id": "Poisons_Pills_Lethal",
-                "Properties": {
-                    "LoadoutSlot": "gear",
-                    "RepositoryId": "ef63eda6-6411-4ce0-b35b-143fc5767fc0"
-                }
-            },
-            {
-                "Id": "Poisons_Pills_Lethal",
-                "Properties": {
-                    "LoadoutSlot": "gear",
-                    "RepositoryId": "ef63eda6-6411-4ce0-b35b-143fc5767fc0"
-                }
-            },
-            {
-                "Id": "Poisons_Pills_Lethal",
-                "Properties": {
-                    "LoadoutSlot": "gear",
-                    "RepositoryId": "ef63eda6-6411-4ce0-b35b-143fc5767fc0"
-                }
-            },
-            {
-                "Id": "Poisons_Pills_Lethal",
-                "Properties": {
-                    "LoadoutSlot": "gear",
-                    "RepositoryId": "ef63eda6-6411-4ce0-b35b-143fc5767fc0"
-                }
-            },
-            {
-                "Id": "Poisons_Pills_Lethal",
-                "Properties": {
-                    "LoadoutSlot": "gear",
-                    "RepositoryId": "ef63eda6-6411-4ce0-b35b-143fc5767fc0"
-                }
-            },
-            {
-                "Id": "Poisons_Pills_Emetic",
-                "Properties": {
-                    "LoadoutSlot": "gear",
-                    "RepositoryId": "c5ec6168-2e5e-4340-b71a-c60f2ee6bd66"
-                }
-            },
-            {
-                "Id": "Poisons_Pills_Emetic",
-                "Properties": {
-                    "LoadoutSlot": "gear",
-                    "RepositoryId": "c5ec6168-2e5e-4340-b71a-c60f2ee6bd66"
-                }
-            },
-            {
-                "Id": "Poisons_Pills_Emetic",
-                "Properties": {
-                    "LoadoutSlot": "gear",
-                    "RepositoryId": "c5ec6168-2e5e-4340-b71a-c60f2ee6bd66"
-                }
-            },
-            {
-                "Id": "Poisons_Pills_Emetic",
-                "Properties": {
-                    "LoadoutSlot": "gear",
-                    "RepositoryId": "c5ec6168-2e5e-4340-b71a-c60f2ee6bd66"
-                }
-            },
-            {
-                "Id": "Poisons_Pills_Emetic",
-                "Properties": {
-                    "LoadoutSlot": "gear",
-                    "RepositoryId": "c5ec6168-2e5e-4340-b71a-c60f2ee6bd66"
-                }
-            },
-            {
-                "Id": "Poisons_Pills_Emetic",
-                "Properties": {
-                    "LoadoutSlot": "gear",
-                    "RepositoryId": "c5ec6168-2e5e-4340-b71a-c60f2ee6bd66"
-                }
-            },
-            {
-                "Id": "Poisons_Pills_Sedative",
-                "Properties": {
-                    "LoadoutSlot": "gear",
-                    "RepositoryId": "ecf7f361-c2aa-4d96-b66d-e973c3e87154"
-                }
-            },
-            {
-                "Id": "Poisons_Pills_Sedative",
-                "Properties": {
-                    "LoadoutSlot": "gear",
-                    "RepositoryId": "ecf7f361-c2aa-4d96-b66d-e973c3e87154"
-                }
-            },
-            {
-                "Id": "Poisons_Pills_Sedative",
-                "Properties": {
-                    "LoadoutSlot": "gear",
-                    "RepositoryId": "ecf7f361-c2aa-4d96-b66d-e973c3e87154"
-                }
-            },
-            {
-                "Id": "Poisons_Pills_Sedative",
-                "Properties": {
-                    "LoadoutSlot": "gear",
-                    "RepositoryId": "ecf7f361-c2aa-4d96-b66d-e973c3e87154"
-                }
-            },
-            {
-                "Id": "Poisons_Pills_Sedative",
-                "Properties": {
-                    "LoadoutSlot": "gear",
-                    "RepositoryId": "ecf7f361-c2aa-4d96-b66d-e973c3e87154"
-                }
-            },
-            {
-                "Id": "Poisons_Pills_Sedative",
-                "Properties": {
-                    "LoadoutSlot": "gear",
-                    "RepositoryId": "ecf7f361-c2aa-4d96-b66d-e973c3e87154"
                 }
             },
             {
@@ -1401,10 +1209,10 @@
         ],
         "DebriefingVideo": "debriefing_hawk",
         "Location": "LOCATION_AUSTRIA",
-        "Title": "freeroammmmmm",
+        "Title": "Himmelstein Free-roam",
         "CodeName_Hint": "SC_Hawk",
         "ScenePath": "assembly:/_pro/scenes/missions/Hawk/scene_hawk.entity",
-        "Description": "UI_CONTRACT_HAWK_DESC",
+        "Description": "Custom Himmelstein contract (free-roam mod necessary)",
         "Id": "5a6951ae-2f45-47d5-88d9-45e409461796",
         "Enginemodes": [
             "singleplayer"
@@ -1493,8 +1301,8 @@
                             "Score_Kill_Moving_Streak_Successive": 1000,
                             "Score_Kill_Explosion": 4000,
                             "Score_Kill_Explosion_Successive": 2000,
-                            "Score_Kill_Civilian": -3000,
-                            "Score_Kill_Civilian_Successive": -500,
+                            "Score_Kill_Civilian": 3000,
+                            "Score_Kill_Civilian_Successive": 500,
                             "Score_Kill_Accident": 5000,
                             "Score_Kill_Accident_Successive": 3000,
                             "Score_Kill_Distraction": 5000,
@@ -1502,24 +1310,11 @@
                             "Score_BodyHidden": 2000,
                             "Score_BodyHidden_Successive": 1000,
                             "Targets": [
-                                "2d241583-bce0-4822-822b-b2f7f155207c",
-                                "2e51798e-bbf2-4872-adc6-d40d847962e4",
-                                "4b4044da-5495-49b6-b624-97606e57ff3a",
-                                "7b108fd9-e385-4766-b428-8bef36e34cae",
-                                "b00f75a8-5ba8-4178-84ba-5458310eb780",
-                                "29cdbd3d-7879-4fea-b8fb-246f9800504e",
-                                "2c7cf854-9027-479e-a7a9-ad5b3142229f",
-                                "c3bfa937-56cd-468e-8b4e-dbbed662e0ca",
-                                "8b5dfea4-7278-4f1b-8e57-1cbcef0dc29b",
-                                "f2512414-e04f-46b3-96ec-bedb6e6aeb88",
-                                "dd0071eb-0a49-4759-86ae-92581fd9dce6",
-                                "47de9521-bd32-4306-a070-0418cd20cfcb",
-                                "d99e8574-63a0-43ca-8943-ac7dfdd5b815",
-                                "a245e588-c084-4464-89c8-acb0ae73e337",
-                                "c90f9a15-b42e-4b00-86de-fc8808159c99",
-                                "d81e6d6c-d10b-4ee3-b313-b4e296464e87",
-                                "b5a423f5-7f02-4ddc-8dc6-fdb64c1ebfcf",
-                                "a95228f3-14ac-4305-8993-24a7f73ec4b6"
+                                "5fb80b94-8b99-42b1-a432-32ec8a7ac924",
+                                "8ec25e69-4930-4f0d-8c7f-435d66940ffa",
+                                "9d97662a-cbd8-435c-8c8c-c5652f3cb8f2",
+                                "0074795b-8de4-4a29-8754-218266e25e44",
+                                "b6cddfb3-4058-43e6-a6ec-9a79d41d289b"
                             ]
                         },
                         "ScoreEvents": {
@@ -1578,24 +1373,11 @@
                         },
                         "Context": {
                             "Targets": [
-                                "2d241583-bce0-4822-822b-b2f7f155207c",
-                                "2e51798e-bbf2-4872-adc6-d40d847962e4",
-                                "4b4044da-5495-49b6-b624-97606e57ff3a",
-                                "7b108fd9-e385-4766-b428-8bef36e34cae",
-                                "b00f75a8-5ba8-4178-84ba-5458310eb780",
-                                "29cdbd3d-7879-4fea-b8fb-246f9800504e",
-                                "2c7cf854-9027-479e-a7a9-ad5b3142229f",
-                                "c3bfa937-56cd-468e-8b4e-dbbed662e0ca",
-                                "8b5dfea4-7278-4f1b-8e57-1cbcef0dc29b",
-                                "f2512414-e04f-46b3-96ec-bedb6e6aeb88",
-                                "dd0071eb-0a49-4759-86ae-92581fd9dce6",
-                                "47de9521-bd32-4306-a070-0418cd20cfcb",
-                                "d99e8574-63a0-43ca-8943-ac7dfdd5b815",
-                                "a245e588-c084-4464-89c8-acb0ae73e337",
-                                "c90f9a15-b42e-4b00-86de-fc8808159c99",
-                                "d81e6d6c-d10b-4ee3-b313-b4e296464e87",
-                                "b5a423f5-7f02-4ddc-8dc6-fdb64c1ebfcf",
-                                "a95228f3-14ac-4305-8993-24a7f73ec4b6"
+                                "5fb80b94-8b99-42b1-a432-32ec8a7ac924",
+                                "8ec25e69-4930-4f0d-8c7f-435d66940ffa",
+                                "9d97662a-cbd8-435c-8c8c-c5652f3cb8f2",
+                                "0074795b-8de4-4a29-8754-218266e25e44",
+                                "b6cddfb3-4058-43e6-a6ec-9a79d41d289b"
                             ],
                             "TotalScore": 0,
                             "Events": [],

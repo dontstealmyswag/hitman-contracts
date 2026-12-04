@@ -1,6 +1,6 @@
 # Himmelstein Custom Contract
 
-Needs to be used with my [free-roam mod](https://github.com/dontstealmyswag/Himmelstein-Free-Roam/releases/tag/v0.2.4).
+Needs to be used with my [free-roam mod](https://github.com/dontstealmyswag/Himmelstein-Free-Roam).
 
 ## Screenshots
 

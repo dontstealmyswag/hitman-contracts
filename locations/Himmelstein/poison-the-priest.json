@@ -1,0 +1,419 @@
+{
+    "Data": {
+        "EnableSaving": false,
+        "Objectives": [
+            {
+                "Type": "statemachine",
+                "Id": "8827d066-bce2-41d7-9f93-5a5553818716",
+                "BriefingText": {
+                    "$loc": {
+                        "key": "UI_CONTRACT_GENERAL_OBJ_KILL",
+                        "data": "$($repository b6cddfb3-4058-43e6-a6ec-9a79d41d289b).Name"
+                    }
+                },
+                "HUDTemplate": {
+                    "display": {
+                        "$loc": {
+                            "key": "UI_CONTRACT_GENERAL_OBJ_KILL",
+                            "data": "$($repository b6cddfb3-4058-43e6-a6ec-9a79d41d289b).Name"
+                        }
+                    }
+                },
+                "Category": "primary",
+                "Definition": {
+                    "Scope": "Hit",
+                    "Context": {
+                        "Targets": [
+                            "b6cddfb3-4058-43e6-a6ec-9a79d41d289b"
+                        ]
+                    },
+                    "States": {
+                        "Start": {
+                            "Kill": [
+                                {
+                                    "Condition": {
+                                        "$and": [
+                                            {
+                                                "$eq": [
+                                                    "$Value.RepositoryId",
+                                                    "b6cddfb3-4058-43e6-a6ec-9a79d41d289b"
+                                                ]
+                                            },
+                                            {
+                                                "$any": {
+                                                    "?": {
+                                                        "$eq": [
+                                                            "$.#",
+                                                            "consumed_poison"
+                                                        ]
+                                                    },
+                                                    "in": [
+                                                        "$Value.KillMethodBroad",
+                                                        "$Value.KillMethodStrict"
+                                                    ]
+                                                }
+                                            }
+                                        ]
+                                    },
+                                    "Transition": "Success"
+                                },
+                                {
+                                    "Condition": {
+                                        "$eq": [
+                                            "$Value.RepositoryId",
+                                            "b6cddfb3-4058-43e6-a6ec-9a79d41d289b"
+                                        ]
+                                    },
+                                    "Transition": "Failure"
+                                }
+                            ]
+                        }
+                    }
+                },
+                "TargetConditions": [
+                    {
+                        "Type": "killmethod",
+                        "HardCondition": true,
+                        "ObjectiveId": "f09e8bc0-2722-4916-8fc3-f3fab2804701",
+                        "KillMethod": "consumed_poison"
+                    }
+                ]
+            },
+            {
+                "Type": "statemachine",
+                "Id": "f09e8bc0-2722-4916-8fc3-f3fab2804701",
+                "Category": "secondary",
+                "Definition": {
+                    "Scope": "Hit",
+                    "Context": {
+                        "Targets": [
+                            "b6cddfb3-4058-43e6-a6ec-9a79d41d289b"
+                        ]
+                    },
+                    "States": {
+                        "Start": {
+                            "Kill": [
+                                {
+                                    "Condition": {
+                                        "$and": [
+                                            {
+                                                "$eq": [
+                                                    "$Value.RepositoryId",
+                                                    "b6cddfb3-4058-43e6-a6ec-9a79d41d289b"
+                                                ]
+                                            },
+                                            {
+                                                "$any": {
+                                                    "?": {
+                                                        "$eq": [
+                                                            "$.#",
+                                                            "consumed_poison"
+                                                        ]
+                                                    },
+                                                    "in": [
+                                                        "$Value.KillMethodBroad",
+                                                        "$Value.KillMethodStrict"
+                                                    ]
+                                                }
+                                            }
+                                        ]
+                                    },
+                                    "Transition": "Success"
+                                },
+                                {
+                                    "Condition": {
+                                        "$eq": [
+                                            "$Value.RepositoryId",
+                                            "b6cddfb3-4058-43e6-a6ec-9a79d41d289b"
+                                        ]
+                                    },
+                                    "Transition": "Failure"
+                                }
+                            ]
+                        }
+                    }
+                }
+            }
+        ],
+        "Bricks": [
+            "assembly:/_pro/scenes/missions/hawk/singleplayer_hawk.brick"
+        ],
+        "GameChangers": [],
+        "MandatoryLoadout": [
+            {
+                "Id": "FIREARMS_HERO_PISTOL_TACTICAL_ICA_19",
+                "Properties": {
+                    "LoadoutSlot": "concealedweapon",
+                    "RepositoryId": "73875794-5a86-410e-84a4-1b5b2f7e5a54"
+                }
+            },
+            {
+                "Id": "Firearm_Dartgun_Tranquilizer",
+                "Properties": {
+                    "LoadoutSlot": "concealedweapon",
+                    "RepositoryId": "26b5496d-9a8c-4059-9d69-d8712078a33c"
+                }
+            },
+            {
+                "Id": "Firearm_Dartgun_EmeticPoison",
+                "Properties": {
+                    "LoadoutSlot": "concealedweapon",
+                    "RepositoryId": "351c144c-8687-426a-a6f0-c4abd7021062"
+                }
+            },
+            {
+                "Id": "Poisons_Syringe_Emetic",
+                "Properties": {
+                    "LoadoutSlot": "gear",
+                    "RepositoryId": "1c50d6e0-11c8-4cbc-be05-f51a8e5013be"
+                }
+            },
+            {
+                "Id": "Poisons_Syringe_Emetic",
+                "Properties": {
+                    "LoadoutSlot": "gear",
+                    "RepositoryId": "1c50d6e0-11c8-4cbc-be05-f51a8e5013be"
+                }
+            },
+            {
+                "Id": "Poisons_Syringe_Emetic",
+                "Properties": {
+                    "LoadoutSlot": "gear",
+                    "RepositoryId": "1c50d6e0-11c8-4cbc-be05-f51a8e5013be"
+                }
+            },
+            {
+                "Id": "Poisons_Syringe_Emetic",
+                "Properties": {
+                    "LoadoutSlot": "gear",
+                    "RepositoryId": "1c50d6e0-11c8-4cbc-be05-f51a8e5013be"
+                }
+            },
+            {
+                "Id": "Poisons_Syringe_Emetic",
+                "Properties": {
+                    "LoadoutSlot": "gear",
+                    "RepositoryId": "1c50d6e0-11c8-4cbc-be05-f51a8e5013be"
+                }
+            },
+            {
+                "Id": "Poisons_Syringe_Emetic",
+                "Properties": {
+                    "LoadoutSlot": "gear",
+                    "RepositoryId": "1c50d6e0-11c8-4cbc-be05-f51a8e5013be"
+                }
+            },
+            {
+                "Id": "Poisons_Syringe_Lethal",
+                "Properties": {
+                    "LoadoutSlot": "gear",
+                    "RepositoryId": "af9ad679-6a7c-4f8e-9700-ceb5e6887666"
+                }
+            },
+            {
+                "Id": "Poisons_Syringe_Lethal",
+                "Properties": {
+                    "LoadoutSlot": "gear",
+                    "RepositoryId": "af9ad679-6a7c-4f8e-9700-ceb5e6887666"
+                }
+            },
+            {
+                "Id": "Poisons_Syringe_Sedative",
+                "Properties": {
+                    "LoadoutSlot": "gear",
+                    "RepositoryId": "c45e59f4-d8e1-4c37-b079-8b74b1fe9b24"
+                }
+            },
+            {
+                "Id": "Poisons_Syringe_Sedative",
+                "Properties": {
+                    "LoadoutSlot": "gear",
+                    "RepositoryId": "c45e59f4-d8e1-4c37-b079-8b74b1fe9b24"
+                }
+            },
+            {
+                "Id": "Melee_Molotov_Cocktail",
+                "Properties": {
+                    "LoadoutSlot": "gear",
+                    "RepositoryId": "a83349bf-3d9c-43ec-92ee-c8c98cbeabc1"
+                }
+            },
+            {
+                "Id": "Melee_Molotov_Cocktail",
+                "Properties": {
+                    "LoadoutSlot": "gear",
+                    "RepositoryId": "a83349bf-3d9c-43ec-92ee-c8c98cbeabc1"
+                }
+            },
+            {
+                "Id": "Melee_Molotov_Cocktail",
+                "Properties": {
+                    "LoadoutSlot": "gear",
+                    "RepositoryId": "a83349bf-3d9c-43ec-92ee-c8c98cbeabc1"
+                }
+            },
+            {
+                "Id": "Melee_Molotov_Cocktail",
+                "Properties": {
+                    "LoadoutSlot": "gear",
+                    "RepositoryId": "a83349bf-3d9c-43ec-92ee-c8c98cbeabc1"
+                }
+            },
+            {
+                "Id": "Melee_Molotov_Cocktail",
+                "Properties": {
+                    "LoadoutSlot": "gear",
+                    "RepositoryId": "a83349bf-3d9c-43ec-92ee-c8c98cbeabc1"
+                }
+            },
+            {
+                "Id": "Coin_Classic",
+                "Properties": {
+                    "LoadoutSlot": "gear",
+                    "RepositoryId": "98bf7fc1-7857-4999-bc99-586c49f24017"
+                }
+            },
+            {
+                "Id": "Coin_Classic",
+                "Properties": {
+                    "LoadoutSlot": "gear",
+                    "RepositoryId": "98bf7fc1-7857-4999-bc99-586c49f24017"
+                }
+            },
+            {
+                "Id": "Coin_Classic",
+                "Properties": {
+                    "LoadoutSlot": "gear",
+                    "RepositoryId": "98bf7fc1-7857-4999-bc99-586c49f24017"
+                }
+            },
+            {
+                "Id": "Coin_Classic",
+                "Properties": {
+                    "LoadoutSlot": "gear",
+                    "RepositoryId": "98bf7fc1-7857-4999-bc99-586c49f24017"
+                }
+            },
+            {
+                "Id": "Coin_Classic",
+                "Properties": {
+                    "LoadoutSlot": "gear",
+                    "RepositoryId": "98bf7fc1-7857-4999-bc99-586c49f24017"
+                }
+            },
+            {
+                "Id": "device_ica_rubberduck_proximity_explosive",
+                "Properties": {
+                    "LoadoutSlot": "gear",
+                    "RepositoryId": "4ca96340-ae60-427b-a011-9e296cd67fd9"
+                }
+            },
+            {
+                "Id": "device_ica_rubberduck_proximity_explosive",
+                "Properties": {
+                    "LoadoutSlot": "gear",
+                    "RepositoryId": "4ca96340-ae60-427b-a011-9e296cd67fd9"
+                }
+            },
+            {
+                "Id": "device_ica_rubberduck_proximity_explosive",
+                "Properties": {
+                    "LoadoutSlot": "gear",
+                    "RepositoryId": "4ca96340-ae60-427b-a011-9e296cd67fd9"
+                }
+            },
+            {
+                "Id": "device_ica_rubberduck_proximity_explosive",
+                "Properties": {
+                    "LoadoutSlot": "gear",
+                    "RepositoryId": "4ca96340-ae60-427b-a011-9e296cd67fd9"
+                }
+            },
+            {
+                "Id": "device_ica_rubberduck_proximity_explosive",
+                "Properties": {
+                    "LoadoutSlot": "gear",
+                    "RepositoryId": "4ca96340-ae60-427b-a011-9e296cd67fd9"
+                }
+            },
+            {
+                "Id": "Melee_Wrench",
+                "Properties": {
+                    "LoadoutSlot": "gear",
+                    "RepositoryId": "494e74b2-f3c0-4c77-be15-8f22a6eed97b"
+                }
+            },
+            {
+                "Id": "Poisons_Pills_Lethal",
+                "Properties": {
+                    "LoadoutSlot": "gear",
+                    "RepositoryId": "ef63eda6-6411-4ce0-b35b-143fc5767fc0"
+                }
+            },
+            {
+                "Id": "Poisons_Pills_Lethal",
+                "Properties": {
+                    "LoadoutSlot": "gear",
+                    "RepositoryId": "ef63eda6-6411-4ce0-b35b-143fc5767fc0"
+                }
+            },
+            {
+                "Id": "Poisons_Pills_Lethal",
+                "Properties": {
+                    "LoadoutSlot": "gear",
+                    "RepositoryId": "ef63eda6-6411-4ce0-b35b-143fc5767fc0"
+                }
+            },
+            {
+                "Id": "Poisons_Pills_Lethal",
+                "Properties": {
+                    "LoadoutSlot": "gear",
+                    "RepositoryId": "ef63eda6-6411-4ce0-b35b-143fc5767fc0"
+                }
+            },
+            {
+                "Id": "Poisons_Pills_Lethal",
+                "Properties": {
+                    "LoadoutSlot": "gear",
+                    "RepositoryId": "ef63eda6-6411-4ce0-b35b-143fc5767fc0"
+                }
+            },
+            {
+                "Id": "Suit_Disguise",
+                "Properties": {
+                    "LoadoutSlot": "disguise",
+                    "RepositoryId": "feef1171-9faa-4c95-b80e-22ae3c9bbec1"
+                }
+            },
+            {
+                "Id": "Tools_Screwdriver_Purple",
+                "Properties": {
+                    "LoadoutSlot": "gear",
+                    "RepositoryId": "beb83e04-23d7-41ec-861b-eb014ebe474a"
+                }
+            }
+        ]
+    },
+    "Metadata": {
+        "CreatorUserId": "fadb923c-e6bb-4283-a537-eb4d1150262e",
+        "IsPublished": true,
+        "Type": "featured",
+        "Location": "LOCATION_AUSTRIA",
+        "Title": "Poison the Priest",
+        "CodeName_Hint": "SC_Hawk",
+        "ScenePath": "assembly:/_pro/scenes/missions/Hawk/scene_hawk.entity",
+        "Description": "Custom Himmelstein contract (free-roam mod necessary)",
+        "TileImage": "images/himmelstein_free_roam/priest_arms_open.jpg",
+        "GroupObjectiveDisplayOrder": [
+            {
+                "Id": "b6cddfb3-4058-43e6-a6ec-9a79d41d289b"
+            }
+        ],
+        "Id": "5a6951ae-2f45-47d5-88d9-45e409461796",
+        "Entitlements": [
+            "LOCATION_AUSTRIA"
+        ],
+        "PublicId": "019645023647"
+    },
+    "UserData": {}
+}

@@ -2,7 +2,7 @@
 
 Needs to be used with my [free-roam mod](https://github.com/dontstealmyswag/Himmelstein-Free-Roam).
 
-## Screenshots
+## Screenshots (taken with v0.2.5 version of free-roam mod deployed)
 
 ![Screenshot 318](Screenshot%20(319).png)
 
